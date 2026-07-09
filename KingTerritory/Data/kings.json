@@ -1,0 +1,788 @@
+[
+  {
+    "id": "suleiman",
+    "name": "Suleiman the Magnificent",
+    "title": "Sultan of the Ottoman Empire",
+    "dynasty": "Ottoman Dynasty",
+    "continent": "Multi-Continent",
+    "reignStart": 1520,
+    "reignEnd": 1566,
+    "biography": "Suleiman I, known as 'the Magnificent' in the West and 'the Lawgiver' in the Islamic world, presided over the Ottoman Empire at the apex of its political, military, and economic power. Under his rule, the empire expanded to encompass much of Southeast Europe, Western Asia, and North Africa. He personally led Ottoman armies in conquering Belgrade, Rhodes, and most of Hungary, and laid siege to Vienna. Suleiman also oversaw a golden age of arts, architecture, and legal reform.",
+    "imageName": "suleiman",
+    "territoryData": [
+      {
+        "year": 1520,
+        "capitalCity": "Constantinople (Istanbul)",
+        "majorBattles": ["Succession secured peacefully"],
+        "keyReforms": ["Reorganized court administration", "Began legal codification"],
+        "timelineEvents": [
+          {"id": "s1520_1", "year": 1520, "title": "Ascension to Throne", "description": "Suleiman became Sultan after the death of his father Selim I, inheriting a vast empire."}
+        ],
+        "territories": [
+          {
+            "id": "ottoman_1520_anatolia",
+            "name": "Anatolia",
+            "coordinates": [
+              [39.0, 26.0], [41.0, 28.0], [42.0, 33.0], [40.0, 38.0], [39.0, 43.0],
+              [37.0, 44.0], [36.0, 40.0], [36.5, 36.0], [37.0, 30.0], [36.5, 28.0]
+            ],
+            "colorHex": "D4A017"
+          },
+          {
+            "id": "ottoman_1520_balkans",
+            "name": "Balkans",
+            "coordinates": [
+              [41.0, 20.0], [42.0, 22.0], [42.5, 26.0], [41.0, 28.0], [39.0, 26.0],
+              [38.0, 22.0], [39.0, 20.0]
+            ],
+            "colorHex": "C49B00"
+          },
+          {
+            "id": "ottoman_1520_levant",
+            "name": "Levant & Egypt",
+            "coordinates": [
+              [36.5, 36.0], [36.0, 40.0], [34.0, 38.0], [31.5, 35.0], [30.0, 32.0],
+              [27.0, 30.0], [25.0, 32.0], [30.0, 33.0], [32.0, 34.0], [34.5, 35.0]
+            ],
+            "colorHex": "B8860B"
+          }
+        ],
+        "estimatedAreaSqKm": 3400000
+      },
+      {
+        "year": 1535,
+        "capitalCity": "Constantinople (Istanbul)",
+        "majorBattles": ["Siege of Belgrade (1521)", "Battle of Mohács (1526)", "Siege of Vienna (1529)", "Conquest of Baghdad (1534)"],
+        "keyReforms": ["Kanuni legal code established", "Grand architectural projects begun", "Alliance with France against Habsburgs"],
+        "timelineEvents": [
+          {"id": "s1535_1", "year": 1521, "title": "Fall of Belgrade", "description": "Ottoman forces captured Belgrade, opening the path to Central Europe."},
+          {"id": "s1535_2", "year": 1526, "title": "Battle of Mohács", "description": "Decisive Ottoman victory that led to the partition of Hungary."},
+          {"id": "s1535_3", "year": 1529, "title": "Siege of Vienna", "description": "First Ottoman siege of Vienna, marking the westernmost extent of expansion in Europe."},
+          {"id": "s1535_4", "year": 1534, "title": "Conquest of Baghdad", "description": "Suleiman captured Baghdad from the Safavids, extending Ottoman control over Mesopotamia."}
+        ],
+        "territories": [
+          {
+            "id": "ottoman_1535_anatolia",
+            "name": "Anatolia",
+            "coordinates": [
+              [39.0, 26.0], [41.0, 28.0], [42.0, 33.0], [40.0, 38.0], [39.0, 43.0],
+              [37.0, 44.0], [36.0, 40.0], [36.5, 36.0], [37.0, 30.0], [36.5, 28.0]
+            ],
+            "colorHex": "D4A017"
+          },
+          {
+            "id": "ottoman_1535_balkans",
+            "name": "Expanded Balkans",
+            "coordinates": [
+              [41.0, 18.0], [44.0, 19.0], [46.0, 20.0], [47.0, 22.0],
+              [46.0, 26.0], [44.0, 28.0], [42.5, 26.0], [41.0, 28.0],
+              [39.0, 26.0], [38.0, 22.0], [39.0, 20.0]
+            ],
+            "colorHex": "C49B00"
+          },
+          {
+            "id": "ottoman_1535_levant",
+            "name": "Levant & Egypt",
+            "coordinates": [
+              [36.5, 36.0], [36.0, 40.0], [34.0, 38.0], [31.5, 35.0], [30.0, 32.0],
+              [27.0, 30.0], [25.0, 32.0], [30.0, 33.0], [32.0, 34.0], [34.5, 35.0]
+            ],
+            "colorHex": "B8860B"
+          },
+          {
+            "id": "ottoman_1535_mesopotamia",
+            "name": "Mesopotamia",
+            "coordinates": [
+              [37.0, 44.0], [36.0, 40.0], [34.0, 38.0], [31.5, 44.0],
+              [33.0, 46.0], [35.0, 46.0], [37.0, 45.0]
+            ],
+            "colorHex": "A0781E"
+          },
+          {
+            "id": "ottoman_1535_nafr",
+            "name": "North Africa Coast",
+            "coordinates": [
+              [37.0, 10.0], [36.5, 8.0], [35.0, 2.0], [35.5, 5.0],
+              [36.0, 8.0], [36.5, 10.0]
+            ],
+            "colorHex": "9B7A1C"
+          }
+        ],
+        "estimatedAreaSqKm": 5200000
+      },
+      {
+        "year": 1560,
+        "capitalCity": "Constantinople (Istanbul)",
+        "majorBattles": ["Siege of Malta (1565)", "Naval dominance in Mediterranean"],
+        "keyReforms": ["Peak of Ottoman architecture under Mimar Sinan", "Comprehensive legal system", "Trade agreements with European powers"],
+        "timelineEvents": [
+          {"id": "s1560_1", "year": 1550, "title": "Süleymaniye Mosque Completed", "description": "The magnificent mosque designed by Sinan became the crown jewel of Ottoman architecture."},
+          {"id": "s1560_2", "year": 1555, "title": "Peace of Amasya", "description": "Treaty with Safavid Persia establishing Ottoman control of Iraq and western Armenia."},
+          {"id": "s1560_3", "year": 1560, "title": "Peak Naval Power", "description": "Ottoman navy dominated the Mediterranean, Red Sea, and Persian Gulf."}
+        ],
+        "territories": [
+          {
+            "id": "ottoman_1560_anatolia",
+            "name": "Anatolia",
+            "coordinates": [
+              [39.0, 26.0], [41.0, 28.0], [42.0, 33.0], [40.0, 38.0], [39.0, 43.0],
+              [37.0, 44.0], [36.0, 40.0], [36.5, 36.0], [37.0, 30.0], [36.5, 28.0]
+            ],
+            "colorHex": "D4A017"
+          },
+          {
+            "id": "ottoman_1560_balkans",
+            "name": "Balkans & Hungary",
+            "coordinates": [
+              [41.0, 17.0], [43.0, 17.0], [45.0, 18.0], [47.5, 18.5],
+              [48.0, 20.0], [47.5, 22.0], [46.5, 27.0], [44.0, 29.0],
+              [42.5, 26.0], [41.0, 28.0], [39.0, 26.0], [38.0, 22.0], [39.0, 19.0]
+            ],
+            "colorHex": "C49B00"
+          },
+          {
+            "id": "ottoman_1560_levant",
+            "name": "Levant, Egypt & Arabia",
+            "coordinates": [
+              [36.5, 36.0], [36.0, 40.0], [34.0, 38.0], [31.5, 35.0], [30.0, 32.0],
+              [24.0, 33.0], [22.0, 36.0], [20.0, 40.0], [25.0, 42.0],
+              [30.0, 38.0], [32.0, 34.0], [34.5, 35.0]
+            ],
+            "colorHex": "B8860B"
+          },
+          {
+            "id": "ottoman_1560_mesopotamia",
+            "name": "Mesopotamia",
+            "coordinates": [
+              [37.0, 44.0], [36.0, 40.0], [34.0, 38.0], [30.5, 44.0],
+              [30.0, 47.0], [33.0, 48.0], [35.0, 46.0], [37.0, 45.0]
+            ],
+            "colorHex": "A0781E"
+          },
+          {
+            "id": "ottoman_1560_nafr",
+            "name": "North Africa",
+            "coordinates": [
+              [37.0, 10.0], [36.5, 8.0], [35.0, 0.0], [34.0, -2.0],
+              [33.0, 0.0], [34.0, 5.0], [35.5, 8.0], [36.5, 10.0]
+            ],
+            "colorHex": "9B7A1C"
+          },
+          {
+            "id": "ottoman_1560_crimea",
+            "name": "Crimea & Black Sea",
+            "coordinates": [
+              [44.0, 29.0], [46.0, 33.0], [46.0, 36.0], [44.5, 34.0],
+              [44.0, 31.0], [43.0, 29.0]
+            ],
+            "colorHex": "8B6914"
+          }
+        ],
+        "estimatedAreaSqKm": 6500000
+      }
+    ],
+    "quizQuestions": [
+      {"id": "sq1", "question": "What was Suleiman I known as in the Islamic world?", "options": ["The Great", "The Lawgiver", "The Conqueror", "The Wise"], "correctAnswerIndex": 1},
+      {"id": "sq2", "question": "Which city did Suleiman capture in 1521, opening the path to Central Europe?", "options": ["Vienna", "Budapest", "Belgrade", "Athens"], "correctAnswerIndex": 2},
+      {"id": "sq3", "question": "What was the capital of the Ottoman Empire under Suleiman?", "options": ["Ankara", "Baghdad", "Constantinople", "Damascus"], "correctAnswerIndex": 2},
+      {"id": "sq4", "question": "Which famous architect served Suleiman, designing the Süleymaniye Mosque?", "options": ["Michelangelo", "Mimar Sinan", "Al-Jazari", "Ibn Battuta"], "correctAnswerIndex": 1},
+      {"id": "sq5", "question": "In what year was the Battle of Mohács, which led to Ottoman control of Hungary?", "options": ["1520", "1522", "1526", "1530"], "correctAnswerIndex": 2}
+    ]
+  },
+  {
+    "id": "genghis",
+    "name": "Genghis Khan",
+    "title": "Founder of the Mongol Empire",
+    "dynasty": "Borjigin Clan",
+    "continent": "Asia",
+    "reignStart": 1206,
+    "reignEnd": 1227,
+    "biography": "Born as Temüjin, Genghis Khan united the nomadic Mongol tribes and founded the Mongol Empire, which became the largest contiguous land empire in history. His military campaigns were marked by brilliant strategy, strict discipline, and innovative tactics. He conquered vast territories spanning from China to Eastern Europe, establishing trade routes and a code of laws known as the Yasa that governed his empire.",
+    "imageName": "genghis",
+    "territoryData": [
+      {
+        "year": 1206,
+        "capitalCity": "Karakorum (established later)",
+        "majorBattles": ["Unification of Mongol tribes"],
+        "keyReforms": ["Established the Yasa law code", "Organized decimal-based military units", "Meritocratic leadership system"],
+        "timelineEvents": [
+          {"id": "g1206_1", "year": 1206, "title": "Proclaimed Great Khan", "description": "Temüjin was proclaimed Genghis Khan (Universal Ruler) at a kurultai, uniting all Mongol and Turkic tribes."}
+        ],
+        "territories": [
+          {
+            "id": "mongol_1206_homeland",
+            "name": "Mongolian Steppe",
+            "coordinates": [
+              [50.0, 95.0], [52.0, 100.0], [52.0, 110.0], [50.0, 115.0],
+              [47.0, 115.0], [44.0, 110.0], [44.0, 100.0], [46.0, 95.0]
+            ],
+            "colorHex": "8B4513"
+          }
+        ],
+        "estimatedAreaSqKm": 2500000
+      },
+      {
+        "year": 1215,
+        "capitalCity": "Karakorum",
+        "majorBattles": ["Conquest of Western Xia (1209)", "Fall of Zhongdu/Beijing (1215)"],
+        "keyReforms": ["Adopted Chinese administrative methods", "Established postal relay system (Yam)", "Promoted religious tolerance"],
+        "timelineEvents": [
+          {"id": "g1215_1", "year": 1209, "title": "Conquest of Western Xia", "description": "The Tangut kingdom of Western Xia submitted to Mongol rule."},
+          {"id": "g1215_2", "year": 1215, "title": "Fall of Zhongdu", "description": "The Jin dynasty capital (modern Beijing) fell to Mongol forces after a prolonged siege."}
+        ],
+        "territories": [
+          {
+            "id": "mongol_1215_homeland",
+            "name": "Mongolia & Northern China",
+            "coordinates": [
+              [52.0, 90.0], [54.0, 100.0], [54.0, 115.0], [50.0, 120.0],
+              [45.0, 118.0], [40.0, 115.0], [38.0, 110.0], [38.0, 105.0],
+              [40.0, 100.0], [42.0, 95.0], [46.0, 90.0]
+            ],
+            "colorHex": "8B4513"
+          },
+          {
+            "id": "mongol_1215_xia",
+            "name": "Western Xia",
+            "coordinates": [
+              [42.0, 95.0], [40.0, 100.0], [38.0, 105.0], [36.0, 103.0],
+              [36.0, 98.0], [38.0, 95.0]
+            ],
+            "colorHex": "A0522D"
+          }
+        ],
+        "estimatedAreaSqKm": 6000000
+      },
+      {
+        "year": 1227,
+        "capitalCity": "Karakorum",
+        "majorBattles": ["Battle of the Indus (1221)", "Conquest of Khwarezmia (1219-1221)", "Campaigns in Russia & Eastern Europe"],
+        "keyReforms": ["Silk Road protection and trade expansion", "Census and taxation systems", "Diplomatic immunity established"],
+        "timelineEvents": [
+          {"id": "g1227_1", "year": 1219, "title": "Invasion of Khwarezmia", "description": "After Khwarezmian Shah killed Mongol envoys, Genghis launched a devastating campaign that destroyed the Khwarezmian Empire."},
+          {"id": "g1227_2", "year": 1221, "title": "Battle of the Indus", "description": "Mongol forces pursued the fleeing Shah to the banks of the Indus River."},
+          {"id": "g1227_3", "year": 1227, "title": "Death of Genghis Khan", "description": "Genghis Khan died during the campaign against Western Xia, leaving an empire spanning from Korea to the Caspian Sea."}
+        ],
+        "territories": [
+          {
+            "id": "mongol_1227_core",
+            "name": "Mongolia & China",
+            "coordinates": [
+              [54.0, 85.0], [56.0, 100.0], [56.0, 120.0], [50.0, 125.0],
+              [45.0, 120.0], [38.0, 115.0], [35.0, 110.0], [35.0, 100.0],
+              [38.0, 93.0], [42.0, 88.0], [48.0, 85.0]
+            ],
+            "colorHex": "8B4513"
+          },
+          {
+            "id": "mongol_1227_central_asia",
+            "name": "Central Asia",
+            "coordinates": [
+              [48.0, 85.0], [42.0, 88.0], [38.0, 93.0], [35.0, 100.0],
+              [33.0, 95.0], [35.0, 68.0], [38.0, 56.0], [42.0, 52.0],
+              [46.0, 55.0], [50.0, 60.0], [52.0, 70.0], [54.0, 85.0]
+            ],
+            "colorHex": "A0522D"
+          },
+          {
+            "id": "mongol_1227_persia",
+            "name": "Eastern Persia",
+            "coordinates": [
+              [38.0, 56.0], [35.0, 68.0], [33.0, 65.0], [30.0, 60.0],
+              [32.0, 55.0], [35.0, 52.0]
+            ],
+            "colorHex": "CD853F"
+          }
+        ],
+        "estimatedAreaSqKm": 24000000
+      }
+    ],
+    "quizQuestions": [
+      {"id": "gq1", "question": "What was Genghis Khan's birth name?", "options": ["Kublai", "Temüjin", "Ögedei", "Jochi"], "correctAnswerIndex": 1},
+      {"id": "gq2", "question": "In what year was Temüjin proclaimed Genghis Khan?", "options": ["1162", "1190", "1206", "1215"], "correctAnswerIndex": 2},
+      {"id": "gq3", "question": "What was the Mongol code of laws called?", "options": ["Sharia", "Yasa", "Hammurabi Code", "Justinian Code"], "correctAnswerIndex": 1},
+      {"id": "gq4", "question": "Which empire did Genghis Khan destroy after they killed his envoys?", "options": ["Song Dynasty", "Byzantine Empire", "Khwarezmian Empire", "Abbasid Caliphate"], "correctAnswerIndex": 2},
+      {"id": "gq5", "question": "What postal relay system did the Mongols establish?", "options": ["Yam", "Pony Express", "Cursus Publicum", "Angarium"], "correctAnswerIndex": 0}
+    ]
+  },
+  {
+    "id": "alexander",
+    "name": "Alexander the Great",
+    "title": "King of Macedon & Pharaoh of Egypt",
+    "dynasty": "Argead Dynasty",
+    "continent": "Multi-Continent",
+    "reignStart": 336,
+    "reignEnd": 323,
+    "biography": "Alexander III of Macedon, commonly known as Alexander the Great, created one of the largest empires in ancient history by the age of 30. Tutored by Aristotle, he assumed the throne at 20 and spent most of his ruling years conducting an unprecedented military campaign through Asia and Northeast Africa. His empire stretched from Greece to northwestern India, and he founded over 20 cities that bore his name, most notably Alexandria in Egypt.",
+    "imageName": "alexander",
+    "territoryData": [
+      {
+        "year": 336,
+        "capitalCity": "Pella, Macedon",
+        "majorBattles": ["Secured control of Greece after Philip II's assassination"],
+        "keyReforms": ["Affirmed alliances with Greek city-states", "Appointed as Hegemon of the Hellenic League"],
+        "timelineEvents": [
+          {"id": "a336_1", "year": 336, "title": "Ascension to Throne", "description": "Alexander became King of Macedon at age 20 after the assassination of his father Philip II."}
+        ],
+        "territories": [
+          {
+            "id": "macedon_336_greece",
+            "name": "Macedonia & Greece",
+            "coordinates": [
+              [41.5, 20.0], [42.0, 22.0], [41.5, 24.0], [41.0, 26.0],
+              [39.0, 26.0], [37.5, 24.0], [37.0, 22.0], [38.0, 20.0]
+            ],
+            "colorHex": "6B3FA0"
+          }
+        ],
+        "estimatedAreaSqKm": 120000
+      },
+      {
+        "year": 331,
+        "capitalCity": "Babylon (after conquest)",
+        "majorBattles": ["Battle of Granicus (334 BC)", "Battle of Issus (333 BC)", "Siege of Tyre (332 BC)", "Battle of Gaugamela (331 BC)"],
+        "keyReforms": ["Founded Alexandria in Egypt", "Adopted Persian administrative practices", "Established new trade routes"],
+        "timelineEvents": [
+          {"id": "a331_1", "year": 334, "title": "Battle of Granicus", "description": "Alexander's first major victory against Persia, securing western Asia Minor."},
+          {"id": "a331_2", "year": 333, "title": "Battle of Issus", "description": "Decisive defeat of Darius III of Persia, opening the Levant to conquest."},
+          {"id": "a331_3", "year": 332, "title": "Conquest of Egypt", "description": "Alexander was welcomed as a liberator and declared Pharaoh of Egypt."},
+          {"id": "a331_4", "year": 331, "title": "Battle of Gaugamela", "description": "The final decisive battle against Darius III, ending the Achaemenid Persian Empire."}
+        ],
+        "territories": [
+          {
+            "id": "macedon_331_greece",
+            "name": "Greece & Macedon",
+            "coordinates": [
+              [41.5, 20.0], [42.0, 22.0], [41.5, 24.0], [41.0, 26.0],
+              [39.0, 26.0], [37.5, 24.0], [37.0, 22.0], [38.0, 20.0]
+            ],
+            "colorHex": "6B3FA0"
+          },
+          {
+            "id": "macedon_331_anatolia",
+            "name": "Asia Minor",
+            "coordinates": [
+              [41.0, 26.0], [42.0, 30.0], [40.0, 36.0], [38.0, 40.0],
+              [36.5, 36.0], [37.0, 30.0], [39.0, 26.0]
+            ],
+            "colorHex": "7B4FB0"
+          },
+          {
+            "id": "macedon_331_levant",
+            "name": "Levant & Egypt",
+            "coordinates": [
+              [36.5, 36.0], [34.0, 36.0], [31.5, 34.0], [30.0, 31.0],
+              [27.0, 30.0], [25.0, 32.0], [30.0, 33.0], [32.0, 34.5]
+            ],
+            "colorHex": "8B5FC0"
+          },
+          {
+            "id": "macedon_331_mesopotamia",
+            "name": "Mesopotamia & Persia",
+            "coordinates": [
+              [38.0, 40.0], [36.0, 44.0], [33.0, 48.0], [30.0, 52.0],
+              [29.0, 48.0], [30.0, 44.0], [32.0, 40.0], [34.0, 38.0]
+            ],
+            "colorHex": "9B6FD0"
+          }
+        ],
+        "estimatedAreaSqKm": 3500000
+      },
+      {
+        "year": 323,
+        "capitalCity": "Babylon",
+        "majorBattles": ["Battle of the Hydaspes (326 BC)", "Campaigns in Bactria & Sogdiana"],
+        "keyReforms": ["Fusion of Greek and Persian cultures", "Mass marriages at Susa", "Expansion of Hellenistic influence"],
+        "timelineEvents": [
+          {"id": "a323_1", "year": 326, "title": "Battle of the Hydaspes", "description": "Alexander defeated King Porus in India, marking the easternmost extent of his empire."},
+          {"id": "a323_2", "year": 325, "title": "Army Mutiny at Hyphasis", "description": "Alexander's troops refused to march further east, forcing the army to turn back."},
+          {"id": "a323_3", "year": 323, "title": "Death in Babylon", "description": "Alexander died in Babylon at age 32, and his empire was subsequently divided among his generals."}
+        ],
+        "territories": [
+          {
+            "id": "macedon_323_greece",
+            "name": "Greece & Macedon",
+            "coordinates": [
+              [41.5, 20.0], [42.0, 22.0], [41.5, 24.0], [41.0, 26.0],
+              [39.0, 26.0], [37.5, 24.0], [37.0, 22.0], [38.0, 20.0]
+            ],
+            "colorHex": "6B3FA0"
+          },
+          {
+            "id": "macedon_323_anatolia",
+            "name": "Asia Minor",
+            "coordinates": [
+              [41.0, 26.0], [42.0, 30.0], [40.0, 36.0], [38.0, 40.0],
+              [36.5, 36.0], [37.0, 30.0], [39.0, 26.0]
+            ],
+            "colorHex": "7B4FB0"
+          },
+          {
+            "id": "macedon_323_levant",
+            "name": "Levant & Egypt",
+            "coordinates": [
+              [36.5, 36.0], [34.0, 36.0], [31.5, 34.0], [30.0, 31.0],
+              [27.0, 30.0], [25.0, 32.0], [30.0, 33.0], [32.0, 34.5]
+            ],
+            "colorHex": "8B5FC0"
+          },
+          {
+            "id": "macedon_323_persia",
+            "name": "Mesopotamia & Persia",
+            "coordinates": [
+              [38.0, 40.0], [36.0, 44.0], [33.0, 50.0], [28.0, 57.0],
+              [26.0, 56.0], [27.0, 52.0], [28.0, 48.0], [30.0, 44.0],
+              [32.0, 40.0], [34.0, 38.0]
+            ],
+            "colorHex": "9B6FD0"
+          },
+          {
+            "id": "macedon_323_central",
+            "name": "Central Asia",
+            "coordinates": [
+              [38.0, 40.0], [40.0, 50.0], [42.0, 58.0], [40.0, 66.0],
+              [38.0, 70.0], [35.0, 68.0], [32.0, 62.0], [28.0, 57.0],
+              [33.0, 50.0], [36.0, 44.0]
+            ],
+            "colorHex": "AB7FE0"
+          },
+          {
+            "id": "macedon_323_india",
+            "name": "Northwestern India",
+            "coordinates": [
+              [35.0, 68.0], [36.0, 72.0], [34.0, 75.0], [31.0, 74.0],
+              [28.0, 68.0], [30.0, 65.0], [32.0, 62.0]
+            ],
+            "colorHex": "BB8FF0"
+          }
+        ],
+        "estimatedAreaSqKm": 5200000
+      }
+    ],
+    "quizQuestions": [
+      {"id": "aq1", "question": "Who was Alexander the Great's famous teacher?", "options": ["Plato", "Socrates", "Aristotle", "Pythagoras"], "correctAnswerIndex": 2},
+      {"id": "aq2", "question": "At what age did Alexander become King of Macedon?", "options": ["16", "18", "20", "25"], "correctAnswerIndex": 2},
+      {"id": "aq3", "question": "Which battle ended the Achaemenid Persian Empire?", "options": ["Battle of Issus", "Battle of Granicus", "Battle of Gaugamela", "Battle of Thermopylae"], "correctAnswerIndex": 2},
+      {"id": "aq4", "question": "What city did Alexander found in Egypt?", "options": ["Cairo", "Memphis", "Alexandria", "Thebes"], "correctAnswerIndex": 2},
+      {"id": "aq5", "question": "Where did Alexander the Great die?", "options": ["Pella", "Athens", "Alexandria", "Babylon"], "correctAnswerIndex": 3}
+    ]
+  },
+  {
+    "id": "akbar",
+    "name": "Akbar the Great",
+    "title": "Emperor of the Mughal Empire",
+    "dynasty": "Mughal Dynasty",
+    "continent": "Asia",
+    "reignStart": 1556,
+    "reignEnd": 1605,
+    "biography": "Abu'l-Fath Jalal-ud-din Muhammad Akbar, known as Akbar the Great, was the third Mughal emperor who reigned from 1556 to 1605. He is widely considered the greatest of the Mughal emperors. Akbar succeeded in extending Mughal power over most of the Indian subcontinent. He is known for his policy of religious tolerance (Sulh-e-Kul), administrative genius, and patronage of art, architecture, and culture. His court included the 'Navratnas' (nine jewels) — nine exceptional scholars and artists.",
+    "imageName": "akbar",
+    "territoryData": [
+      {
+        "year": 1556,
+        "capitalCity": "Delhi",
+        "majorBattles": ["Second Battle of Panipat (1556)"],
+        "keyReforms": ["Regent Bairam Khan managed early administration", "Secured Mughal control of Delhi and Agra"],
+        "timelineEvents": [
+          {"id": "ak1556_1", "year": 1556, "title": "Ascension & Battle of Panipat", "description": "13-year-old Akbar became emperor and his forces won the crucial Second Battle of Panipat against Hemu."}
+        ],
+        "territories": [
+          {
+            "id": "mughal_1556_core",
+            "name": "Delhi-Agra Region",
+            "coordinates": [
+              [30.0, 75.0], [30.0, 80.0], [28.0, 82.0], [26.0, 81.0],
+              [25.0, 78.0], [25.5, 75.0], [27.0, 73.0]
+            ],
+            "colorHex": "1E7B3A"
+          },
+          {
+            "id": "mughal_1556_punjab",
+            "name": "Punjab",
+            "coordinates": [
+              [33.0, 72.0], [33.0, 76.0], [30.0, 77.0], [30.0, 75.0],
+              [27.0, 73.0], [28.0, 71.0], [30.0, 70.0]
+            ],
+            "colorHex": "2E8B4A"
+          }
+        ],
+        "estimatedAreaSqKm": 500000
+      },
+      {
+        "year": 1580,
+        "capitalCity": "Fatehpur Sikri",
+        "majorBattles": ["Conquest of Gujarat (1572)", "Conquest of Bengal (1576)", "Conquest of Rajputana"],
+        "keyReforms": ["Mansabdari system established", "Din-i-Ilahi religious movement", "Revenue reforms under Todar Mal", "Abolished Jizya tax"],
+        "timelineEvents": [
+          {"id": "ak1580_1", "year": 1572, "title": "Conquest of Gujarat", "description": "Akbar conquered the wealthy province of Gujarat, securing access to maritime trade."},
+          {"id": "ak1580_2", "year": 1575, "title": "Ibadat Khana Built", "description": "Akbar built the House of Worship at Fatehpur Sikri for religious discussions."},
+          {"id": "ak1580_3", "year": 1576, "title": "Battle of Haldighati", "description": "Mughal forces defeated Rana Pratap of Mewar, extending control in Rajputana."}
+        ],
+        "territories": [
+          {
+            "id": "mughal_1580_core",
+            "name": "Hindustan (North India)",
+            "coordinates": [
+              [34.0, 72.0], [34.0, 78.0], [30.0, 82.0], [27.0, 85.0],
+              [24.0, 88.0], [22.0, 88.0], [22.0, 85.0], [23.0, 82.0],
+              [24.0, 78.0], [23.5, 74.0], [24.0, 71.0], [27.0, 69.0], [30.0, 68.0]
+            ],
+            "colorHex": "1E7B3A"
+          },
+          {
+            "id": "mughal_1580_rajput",
+            "name": "Rajputana & Gujarat",
+            "coordinates": [
+              [27.0, 69.0], [24.0, 71.0], [23.5, 74.0], [22.0, 73.0],
+              [20.0, 72.0], [21.0, 69.0], [23.0, 68.0]
+            ],
+            "colorHex": "2E8B4A"
+          },
+          {
+            "id": "mughal_1580_kashmir",
+            "name": "Kashmir & Afghanistan",
+            "coordinates": [
+              [36.0, 68.0], [36.0, 76.0], [34.0, 78.0], [34.0, 72.0],
+              [33.0, 68.0]
+            ],
+            "colorHex": "3E9B5A"
+          }
+        ],
+        "estimatedAreaSqKm": 2500000
+      },
+      {
+        "year": 1605,
+        "capitalCity": "Agra",
+        "majorBattles": ["Conquest of Deccan regions", "Conquest of Sindh", "Conquest of Baluchistan", "Conquest of Kandahar"],
+        "keyReforms": ["Deccan policy established", "Revenue system perfected", "Akbarnama commissioned", "Nine Jewels (Navratnas) court"],
+        "timelineEvents": [
+          {"id": "ak1605_1", "year": 1595, "title": "Conquest of Kandahar", "description": "Mughal forces captured the strategic fortress of Kandahar from the Safavids."},
+          {"id": "ak1605_2", "year": 1600, "title": "Deccan Campaigns", "description": "Akbar personally led campaigns to subjugate the Deccan sultanates."},
+          {"id": "ak1605_3", "year": 1605, "title": "Death of Akbar", "description": "Akbar died in Agra, leaving behind one of the most powerful empires in the world."}
+        ],
+        "territories": [
+          {
+            "id": "mughal_1605_core",
+            "name": "Northern India",
+            "coordinates": [
+              [36.0, 68.0], [36.0, 78.0], [30.0, 82.0], [27.0, 85.0],
+              [24.0, 88.0], [22.0, 88.0], [22.0, 85.0], [23.0, 82.0],
+              [24.0, 78.0], [23.5, 74.0], [24.0, 71.0], [27.0, 69.0],
+              [30.0, 68.0], [33.0, 66.0]
+            ],
+            "colorHex": "1E7B3A"
+          },
+          {
+            "id": "mughal_1605_west",
+            "name": "Gujarat, Sindh & Baluchistan",
+            "coordinates": [
+              [30.0, 68.0], [27.0, 69.0], [24.0, 71.0], [23.5, 74.0],
+              [22.0, 73.0], [20.0, 72.0], [21.0, 68.0], [24.0, 64.0],
+              [27.0, 63.0], [29.0, 65.0]
+            ],
+            "colorHex": "2E8B4A"
+          },
+          {
+            "id": "mughal_1605_deccan",
+            "name": "Deccan",
+            "coordinates": [
+              [22.0, 73.0], [22.0, 82.0], [20.0, 84.0], [18.0, 82.0],
+              [16.0, 78.0], [17.0, 74.0], [19.0, 72.0], [20.0, 72.0]
+            ],
+            "colorHex": "3E9B5A"
+          },
+          {
+            "id": "mughal_1605_bengal",
+            "name": "Bengal & East",
+            "coordinates": [
+              [27.0, 85.0], [26.0, 90.0], [24.0, 92.0], [22.0, 92.0],
+              [22.0, 88.0], [24.0, 88.0]
+            ],
+            "colorHex": "4EAB6A"
+          },
+          {
+            "id": "mughal_1605_afghan",
+            "name": "Afghanistan & Kandahar",
+            "coordinates": [
+              [36.0, 68.0], [33.0, 66.0], [30.0, 65.0], [31.0, 62.0],
+              [33.0, 62.0], [35.0, 64.0]
+            ],
+            "colorHex": "5EBB7A"
+          }
+        ],
+        "estimatedAreaSqKm": 4000000
+      }
+    ],
+    "quizQuestions": [
+      {"id": "akq1", "question": "At what age did Akbar become emperor?", "options": ["10", "13", "16", "18"], "correctAnswerIndex": 1},
+      {"id": "akq2", "question": "What was Akbar's policy of religious tolerance called?", "options": ["Din-i-Ilahi", "Sulh-e-Kul", "Jaziya", "Dhimmi"], "correctAnswerIndex": 1},
+      {"id": "akq3", "question": "Who implemented Akbar's revenue reform system?", "options": ["Birbal", "Todar Mal", "Abul Fazl", "Tansen"], "correctAnswerIndex": 1},
+      {"id": "akq4", "question": "What was the name of the city Akbar built as his capital?", "options": ["Taj Mahal", "Red Fort", "Fatehpur Sikri", "Agra Fort"], "correctAnswerIndex": 2},
+      {"id": "akq5", "question": "What were Akbar's nine exceptional courtiers called?", "options": ["Navratnas", "Sardars", "Mansabdars", "Viziers"], "correctAnswerIndex": 0}
+    ]
+  },
+  {
+    "id": "charlemagne",
+    "name": "Charlemagne",
+    "title": "Emperor of the Carolingian Empire",
+    "dynasty": "Carolingian Dynasty",
+    "continent": "Europe",
+    "reignStart": 768,
+    "reignEnd": 814,
+    "biography": "Charlemagne, also known as Charles the Great, was King of the Franks and Lombards and Emperor of the Romans. He united much of Western and Central Europe during the early Middle Ages. He is considered the 'Father of Europe' for his role in uniting most of Western Europe for the first time since the classical era of the Roman Empire. His reign marked the Carolingian Renaissance, a period of cultural and intellectual revival.",
+    "imageName": "charlemagne",
+    "territoryData": [
+      {
+        "year": 768,
+        "capitalCity": "Aachen",
+        "majorBattles": ["Succession from Pepin the Short"],
+        "keyReforms": ["Consolidated Frankish territories", "Began educational reforms"],
+        "timelineEvents": [
+          {"id": "c768_1", "year": 768, "title": "Joint Accession", "description": "Charlemagne became co-ruler of the Franks with his brother Carloman after the death of their father Pepin the Short."}
+        ],
+        "territories": [
+          {
+            "id": "carol_768_francia",
+            "name": "Francia",
+            "coordinates": [
+              [51.0, 2.0], [51.0, 7.0], [49.0, 8.0], [47.0, 8.0],
+              [45.0, 6.0], [43.5, 4.0], [43.0, 1.0], [44.0, -1.0],
+              [46.0, -2.0], [48.0, -3.0], [50.0, 0.0]
+            ],
+            "colorHex": "1A5276"
+          }
+        ],
+        "estimatedAreaSqKm": 400000
+      },
+      {
+        "year": 790,
+        "capitalCity": "Aachen",
+        "majorBattles": ["Conquest of Lombard Kingdom (773-774)", "Saxon Wars (began 772)", "Campaign against Bavaria (788)"],
+        "keyReforms": ["Carolingian minuscule script introduced", "Palatine school established at Aachen", "Church reform initiatives"],
+        "timelineEvents": [
+          {"id": "c790_1", "year": 774, "title": "Conquest of Lombardy", "description": "Charlemagne conquered the Lombard Kingdom in northern Italy and took the title 'King of the Lombards.'"},
+          {"id": "c790_2", "year": 778, "title": "Battle of Roncevaux Pass", "description": "Charlemagne's rearguard was ambushed in the Pyrenees, later immortalized in the Song of Roland."},
+          {"id": "c790_3", "year": 788, "title": "Annexation of Bavaria", "description": "Duke Tassilo III of Bavaria was deposed and Bavaria was incorporated into the Frankish realm."}
+        ],
+        "territories": [
+          {
+            "id": "carol_790_francia",
+            "name": "Francia",
+            "coordinates": [
+              [51.0, 2.0], [51.0, 7.0], [49.0, 8.0], [47.0, 8.0],
+              [45.0, 6.0], [43.5, 4.0], [43.0, 1.0], [44.0, -1.0],
+              [46.0, -2.0], [48.0, -3.0], [50.0, 0.0]
+            ],
+            "colorHex": "1A5276"
+          },
+          {
+            "id": "carol_790_saxony",
+            "name": "Saxony & Germanic Lands",
+            "coordinates": [
+              [51.0, 7.0], [53.0, 8.0], [54.0, 10.0], [54.0, 12.0],
+              [52.0, 13.0], [50.0, 12.0], [49.0, 10.0], [49.0, 8.0]
+            ],
+            "colorHex": "2471A3"
+          },
+          {
+            "id": "carol_790_lombardy",
+            "name": "Northern Italy",
+            "coordinates": [
+              [47.0, 8.0], [46.5, 11.0], [46.0, 13.0], [44.0, 12.0],
+              [43.0, 11.0], [44.0, 8.0], [45.0, 6.0]
+            ],
+            "colorHex": "2980B9"
+          },
+          {
+            "id": "carol_790_bavaria",
+            "name": "Bavaria",
+            "coordinates": [
+              [49.0, 10.0], [50.0, 12.0], [49.0, 14.0], [48.0, 15.0],
+              [47.0, 14.0], [46.5, 12.0], [47.0, 10.0], [48.0, 9.0]
+            ],
+            "colorHex": "3498DB"
+          }
+        ],
+        "estimatedAreaSqKm": 900000
+      },
+      {
+        "year": 814,
+        "capitalCity": "Aachen",
+        "majorBattles": ["Avar Wars (791-796)", "Final Saxon Wars", "Spanish March campaigns"],
+        "keyReforms": ["Carolingian Renaissance in full bloom", "Standardized weights and measures", "Imperial administrative system (counties)"],
+        "timelineEvents": [
+          {"id": "c814_1", "year": 800, "title": "Crowned Emperor", "description": "Pope Leo III crowned Charlemagne Emperor of the Romans on Christmas Day, reviving the concept of a Western Roman Empire."},
+          {"id": "c814_2", "year": 804, "title": "End of Saxon Wars", "description": "After 30 years of conflict, the Saxons were finally subdued and Christianized."},
+          {"id": "c814_3", "year": 814, "title": "Death of Charlemagne", "description": "Charlemagne died at Aachen at age 71, leaving behind the largest Western European empire since Rome."}
+        ],
+        "territories": [
+          {
+            "id": "carol_814_francia",
+            "name": "Francia & Burgundy",
+            "coordinates": [
+              [51.0, 1.0], [51.0, 7.0], [49.0, 8.0], [47.0, 8.0],
+              [45.0, 7.0], [44.0, 5.0], [43.0, 3.0], [42.5, 1.0],
+              [43.0, -1.0], [45.0, -2.0], [48.0, -4.0], [50.0, -1.0]
+            ],
+            "colorHex": "1A5276"
+          },
+          {
+            "id": "carol_814_saxony",
+            "name": "Saxony & Frisia",
+            "coordinates": [
+              [51.0, 7.0], [53.5, 7.0], [54.5, 9.0], [55.0, 11.0],
+              [54.0, 13.0], [52.0, 14.0], [50.0, 12.0], [49.0, 10.0], [49.0, 8.0]
+            ],
+            "colorHex": "2471A3"
+          },
+          {
+            "id": "carol_814_italy",
+            "name": "Italy",
+            "coordinates": [
+              [47.0, 8.0], [46.5, 11.0], [46.0, 14.0], [44.5, 14.0],
+              [42.0, 13.0], [41.0, 14.0], [41.5, 15.0], [42.0, 13.0],
+              [43.0, 11.0], [44.0, 8.0], [45.0, 7.0]
+            ],
+            "colorHex": "2980B9"
+          },
+          {
+            "id": "carol_814_bavaria_pannonia",
+            "name": "Bavaria & Pannonia",
+            "coordinates": [
+              [49.0, 10.0], [50.0, 12.0], [50.0, 16.0], [48.0, 18.0],
+              [47.0, 17.0], [46.0, 16.0], [46.0, 14.0], [46.5, 12.0],
+              [47.0, 10.0], [48.0, 9.0]
+            ],
+            "colorHex": "3498DB"
+          },
+          {
+            "id": "carol_814_spanish_march",
+            "name": "Spanish March",
+            "coordinates": [
+              [43.0, -1.0], [42.5, 1.0], [42.0, 3.0], [41.5, 3.0],
+              [41.5, 1.0], [42.0, -1.0]
+            ],
+            "colorHex": "5DADE2"
+          },
+          {
+            "id": "carol_814_east",
+            "name": "Eastern Marches",
+            "coordinates": [
+              [52.0, 14.0], [51.0, 16.0], [50.0, 16.0], [49.0, 14.0],
+              [50.0, 12.0]
+            ],
+            "colorHex": "85C1E9"
+          }
+        ],
+        "estimatedAreaSqKm": 1200000
+      }
+    ],
+    "quizQuestions": [
+      {"id": "cq1", "question": "What was Charlemagne also known as?", "options": ["Charles the Bold", "Charles the Great", "Charles the Wise", "Charles the Fair"], "correctAnswerIndex": 1},
+      {"id": "cq2", "question": "Where was Charlemagne's capital?", "options": ["Paris", "Rome", "Aachen", "Tours"], "correctAnswerIndex": 2},
+      {"id": "cq3", "question": "Who crowned Charlemagne Emperor of the Romans?", "options": ["Pope Gregory I", "Pope Leo III", "Pope Urban II", "Pope Innocent III"], "correctAnswerIndex": 1},
+      {"id": "cq4", "question": "In what year was Charlemagne crowned Emperor?", "options": ["768", "774", "800", "814"], "correctAnswerIndex": 2},
+      {"id": "cq5", "question": "What cultural revival occurred under Charlemagne?", "options": ["Gothic Renaissance", "Carolingian Renaissance", "Italian Renaissance", "Frankish Enlightenment"], "correctAnswerIndex": 1}
+    ]
+  }
+]
